@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Веса YOLO (скачиваются при первом запуске)
+*.pt
+runs/
+
+# Исходные и выходные видео
+*.mp4
+*.avi
+*.mov
+
+# Артефакты прогона
+events*.csv
+report*.txt
+intervals_report*.txt
+report_approach*.png
+output*.mp4
+
+# IDE / ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
